@@ -24,7 +24,7 @@ export function Hero() {
             Precision PCB Assembly for Prototypes, Pilot Builds &amp; Production
           </h1>
           <p className="mt-5 max-w-lg text-base leading-7 text-text-secondary">
-            CirqForge helps electronics companies turn PCB designs into reliable assembled
+            Anvay Electronics helps electronics companies turn PCB designs into reliable assembled
             boards through controlled SMT, through-hole and mixed-technology assembly.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">

@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Terms",
-  description: "Terms of use for the CirqForge website.",
+  description: "Terms of use for the Anvay Electronics website.",
   path: "/terms",
 });
 

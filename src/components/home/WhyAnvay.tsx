@@ -26,12 +26,12 @@ const points = [
   },
 ];
 
-export function WhyCirqForge() {
+export function WhyAnvay() {
   return (
     <section className="bg-surface py-20 sm:py-28">
       <Container>
         <SectionHeading
-          eyebrow="Why CirqForge"
+          eyebrow="Why Anvay Electronics"
           title="A Practical Manufacturing Partner, Not Just a Production Line"
         />
         <ul className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">

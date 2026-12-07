@@ -12,7 +12,7 @@ export function IndustriesPreview() {
         <SectionHeading
           eyebrow="Industries"
           title="Supporting Applications Such As"
-          description="From industrial automation to connected devices, CirqForge supports a range of electronics applications with practical assembly services."
+          description="From industrial automation to connected devices, Anvay Electronics supports a range of electronics applications with practical assembly services."
         />
         <ul className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {industries.slice(0, 4).map((industry, i) => (

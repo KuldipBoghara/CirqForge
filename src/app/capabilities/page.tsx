@@ -8,7 +8,7 @@ import { capabilities, capabilityStatusLabel, type CapabilityStatus } from "@/da
 export const metadata = pageMetadata({
   title: "PCB Assembly Capabilities",
   description:
-    "CirqForge's PCB assembly capabilities: SMT, through-hole, mixed technology, prototype and low-volume production, component sourcing and DFM review.",
+    "Anvay Electronics' PCB assembly capabilities: SMT, through-hole, mixed technology, prototype and low-volume production, component sourcing and DFM review.",
   path: "/capabilities",
 });
 
@@ -26,7 +26,7 @@ export default function CapabilitiesPage() {
       <PageHero
         eyebrow="Capabilities"
         title="PCB Assembly Capabilities"
-        description="From prototype builds to recurring production, CirqForge provides practical assembly services designed around your board, volume and production requirements."
+        description="From prototype builds to recurring production, Anvay Electronics provides practical assembly services designed around your board, volume and production requirements."
         breadcrumb={[{ label: "Capabilities" }]}
       />
 

@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Privacy Policy",
-  description: "How CirqForge handles information shared through this website.",
+  description: "How Anvay Electronics handles information shared through this website.",
   path: "/privacy",
 });
 

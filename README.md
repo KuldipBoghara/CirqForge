@@ -1,6 +1,6 @@
-# CirqForge — PCB Assembly & Electronics Manufacturing
+# Anvay Electronics — PCB Assembly & Electronics Manufacturing
 
-Marketing website for CirqForge, built with Next.js (App Router), TypeScript,
+Marketing website for Anvay Electronics, built with Next.js (App Router), TypeScript,
 Tailwind CSS v4 and Framer Motion. Static content, statically generated
 (SSG) at build time — no backend, no database. Built from the plan in
 `implementation_docs/`.
@@ -38,7 +38,7 @@ Carried over from `implementation_docs/04_IMPLEMENTATION_PLAN.md` §24, plus
 decisions made during this build:
 
 - [ ] Confirm domain and set `NEXT_PUBLIC_SITE_URL` (currently defaults to
-      the placeholder `https://cirqforge.com` in `src/lib/site.ts`).
+      the placeholder `https://anvayelectronics.com` in `src/lib/site.ts`).
 - [ ] Replace the placeholder contact email in `src/lib/site.ts` with a real
       business address once one exists.
 - [ ] Verify every capability status in `src/data/capabilities.ts` against
@@ -54,7 +54,7 @@ decisions made during this build:
 Hero and section photos are real, freely-licensed photos sourced from
 Unsplash (Unsplash License — free for commercial use). PCB trace overlays,
 the logo mark and diagrams are custom inline SVG. Swap the files in
-`public/images/` for actual CirqForge facility photography when available —
+`public/images/` for actual Anvay Electronics facility photography when available —
 that's explicitly called out in the plan as the highest-value future
 improvement.
 

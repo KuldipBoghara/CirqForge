@@ -9,7 +9,7 @@ import { processSteps } from "@/data/process";
 export const metadata = pageMetadata({
   title: "Manufacturing Process",
   description:
-    "CirqForge's PCB assembly process: enquiry, engineering review, sourcing and kitting, assembly, inspection and testing, packing and delivery.",
+    "Anvay Electronics' PCB assembly process: enquiry, engineering review, sourcing and kitting, assembly, inspection and testing, packing and delivery.",
   path: "/process",
 });
 

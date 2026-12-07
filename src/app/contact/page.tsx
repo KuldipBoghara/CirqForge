@@ -10,7 +10,7 @@ import { whatsappUrl, telUrl, mailUrl } from "@/lib/whatsapp";
 export const metadata = pageMetadata({
   title: "Contact & Get a Quote",
   description:
-    "Contact CirqForge for a PCB assembly quote. Send your Gerber files, BOM, Pick-and-Place file and required quantity for an initial review.",
+    "Contact Anvay Electronics for a PCB assembly quote. Send your Gerber files, BOM, Pick-and-Place file and required quantity for an initial review.",
   path: "/contact",
 });
 

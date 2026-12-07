@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "SMT, THT & Mixed PCB Assembly Services",
   description:
-    "PCB assembly services from CirqForge: SMT assembly, through-hole assembly, mixed technology, and prototype and pilot builds in Rajkot, Gujarat.",
+    "PCB assembly services from Anvay Electronics: SMT assembly, through-hole assembly, mixed technology, and prototype and pilot builds in Rajkot, Gujarat.",
   path: "/services",
 });
 
@@ -57,7 +57,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="SMT, THT & Mixed PCB Assembly"
-        description="CirqForge provides PCB assembly services for companies that need reliable electronics manufacturing without building and operating their own assembly line."
+        description="Anvay Electronics provides PCB assembly services for companies that need reliable electronics manufacturing without building and operating their own assembly line."
         breadcrumb={[{ label: "Services" }]}
       />
 
@@ -98,7 +98,7 @@ export default function ServicesPage() {
           <SectionHeading
             eyebrow="Component Sourcing & Rework"
             title="Support Beyond Assembly"
-            description="Alongside SMT and through-hole assembly, CirqForge offers BOM review and component procurement support, plus controlled rework and assembly assistance for suitable boards."
+            description="Alongside SMT and through-hole assembly, Anvay Electronics offers BOM review and component procurement support, plus controlled rework and assembly assistance for suitable boards."
           />
         </Container>
       </section>

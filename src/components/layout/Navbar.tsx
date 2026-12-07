@@ -29,7 +29,7 @@ export function Navbar() {
       }`}
     >
       <Container className="flex h-16 items-center justify-between sm:h-18">
-        <Link href="/" className="shrink-0" aria-label={`${"CirqForge"} home`}>
+        <Link href="/" className="shrink-0" aria-label={`${"Anvay Electronics"} home`}>
           <Logo />
         </Link>
 

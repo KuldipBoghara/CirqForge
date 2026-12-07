@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Quality",
   description:
-    "Quality built into CirqForge's PCB assembly process: incoming control, process control, inspection, traceability and customer requirements.",
+    "Quality built into Anvay Electronics' PCB assembly process: incoming control, process control, inspection, traceability and customer requirements.",
   path: "/quality",
 });
 
@@ -76,7 +76,7 @@ export default function QualityPage() {
       <section className="bg-surface py-16 sm:py-20">
         <Container className="max-w-2xl">
           <p className="text-sm leading-6 text-text-secondary">
-            CirqForge does not claim ISO or IPC certification, and does not use AOI, SPI or
+            Anvay Electronics does not claim ISO or IPC certification, and does not use AOI, SPI or
             X-ray inspection until such equipment and processes are actually installed and
             verified. Quality documentation such as assembly specifications, inspection
             checklists and certificates of conformance will be made available here as they

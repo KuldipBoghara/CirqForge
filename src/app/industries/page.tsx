@@ -9,7 +9,7 @@ import { industries } from "@/data/industries";
 export const metadata = pageMetadata({
   title: "Industries We Support",
   description:
-    "CirqForge supports applications such as industrial automation, IoT and smart devices, consumer electronics, instrumentation and more.",
+    "Anvay Electronics supports applications such as industrial automation, IoT and smart devices, consumer electronics, instrumentation and more.",
   path: "/industries",
 });
 
@@ -19,7 +19,7 @@ export default function IndustriesPage() {
       <PageHero
         eyebrow="Industries"
         title="Supporting Applications Such As..."
-        description="CirqForge works with electronics companies across a range of applications. Industries below describe example use cases, not formal certification or qualification for regulated sectors."
+        description="Anvay Electronics works with electronics companies across a range of applications. Industries below describe example use cases, not formal certification or qualification for regulated sectors."
         breadcrumb={[{ label: "Industries" }]}
       />
 

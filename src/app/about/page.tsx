@@ -7,9 +7,9 @@ import { CtaSection } from "@/components/home/CtaSection";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "About CirqForge",
+  title: "About Anvay Electronics",
   description:
-    "CirqForge is being built to provide responsive, practical PCB assembly support for businesses in Rajkot, Gujarat that need dependable production.",
+    "Anvay Electronics is being built to provide responsive, practical PCB assembly support for businesses in Rajkot, Gujarat that need dependable production.",
   path: "/about",
 });
 
@@ -35,7 +35,7 @@ export default function AboutPage() {
         <Container className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-center">
           <div>
             <p className="text-base leading-7 text-text-secondary">
-              CirqForge is being built to provide responsive, practical PCB assembly support
+              Anvay Electronics is being built to provide responsive, practical PCB assembly support
               for businesses that need dependable production without unnecessary complexity.
               We work with electronics product companies, hardware startups and manufacturers
               who need a partner that communicates clearly from first enquiry through delivery.

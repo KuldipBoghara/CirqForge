@@ -1,8 +1,8 @@
 export const site = {
-  name: "CirqForge",
+  name: "Anvay Electronics",
   descriptor: "PCB Assembly & Electronics Manufacturing",
   tagline: "Precision in Every Connection.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://cirqforge.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://anvayelectronics.com",
   locality: "Rajkot",
   region: "Gujarat",
   country: "India",
@@ -12,7 +12,7 @@ export const site = {
   whatsappNumber: "919106911156",
   email: "bogharakuldip@gmail.com",
   whatsappDefaultMessage:
-    "Hello CirqForge, I would like to discuss PCB assembly for my project. I can share the Gerber, BOM and Pick-and-Place files.",
+    "Hello Anvay Electronics, I would like to discuss PCB assembly for my project. I can share the Gerber, BOM and Pick-and-Place files.",
 } as const;
 
 export const navLinks = [

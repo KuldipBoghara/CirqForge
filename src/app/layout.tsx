@@ -16,11 +16,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "PCB Assembly & SMT Services in Rajkot, Gujarat | CirqForge",
+    default: "PCB Assembly & SMT Services in Rajkot, Gujarat | Anvay Electronics",
     template: `%s | ${site.name}`,
   },
   description:
-    "CirqForge provides PCB assembly, SMT, through-hole and mixed-technology assembly services for prototypes, pilot builds and production in Rajkot, Gujarat.",
+    "Anvay Electronics provides PCB assembly, SMT, through-hole and mixed-technology assembly services for prototypes, pilot builds and production in Rajkot, Gujarat.",
   keywords: [
     "PCB assembly Rajkot",
     "PCB assembly Gujarat",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
     "electronics manufacturing Rajkot",
   ],
   openGraph: {
-    title: "PCB Assembly & SMT Services in Rajkot, Gujarat | CirqForge",
+    title: "PCB Assembly & SMT Services in Rajkot, Gujarat | Anvay Electronics",
     description:
-      "CirqForge provides PCB assembly, SMT, through-hole and mixed-technology assembly services for prototypes, pilot builds and production in Rajkot, Gujarat.",
+      "Anvay Electronics provides PCB assembly, SMT, through-hole and mixed-technology assembly services for prototypes, pilot builds and production in Rajkot, Gujarat.",
     url: site.url,
     siteName: site.name,
     locale: "en_IN",
